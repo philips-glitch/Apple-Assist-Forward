@@ -1,0 +1,8 @@
+{
+  "name": "Assist Forward",
+  "description": "アップルオートネットワーク加盟店専用の車両管理・委託販売・短期ワンプラ、商談プラットフォーム。新名称：Assist Forward。",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
